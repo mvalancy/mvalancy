@@ -13,7 +13,7 @@ Owner of [Valpatel Software](https://valpatel.com): autonomous systems, simulati
 <td width="50%" valign="top">
 <a href="https://cad-agent.valpatel.com"><img src="assets/spot/cad-agent-dark.svg" width="100%" alt="cad-agent: your one stop shop for agentic CAD."></a>
 <br><a href="https://github.com/Valpatel/cad-agent"><img src="https://img.shields.io/github/v/release/Valpatel/cad-agent?style=flat-square&amp;label=release&amp;sort=date" alt="latest release"> <img src="https://img.shields.io/github/stars/Valpatel/cad-agent?style=flat-square&amp;label=%E2%98%85" alt="stars"></a>
-<br><sub><b>New</b> · Dec 12 · Place the datum decision after the inspection…</sub>
+<br><sub><b>New</b> · Dec 22 · Give the clearance demo's steps before the…</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://gyropup.com"><img src="assets/spot/gyropup-dark.svg" width="100%" alt="Gyropup: a research robot designed to balance on two wheel-legs, with a foam-ball turret."></a>
@@ -25,7 +25,7 @@ Owner of [Valpatel Software](https://valpatel.com): autonomous systems, simulati
 <td width="50%" valign="top">
 <a href="https://github.com/mvalancy/val-ark"><img src="assets/spot/val-ark-dark.svg" width="100%" alt="val-ark: fills a disk with open-source tools, AI models and Wikipedia, then serves it offline."></a>
 <br><a href="https://github.com/mvalancy/val-ark"><img src="https://img.shields.io/github/v/release/mvalancy/val-ark?style=flat-square&amp;label=release&amp;sort=date" alt="latest release"> <img src="https://img.shields.io/github/stars/mvalancy/val-ark?style=flat-square&amp;label=%E2%98%85" alt="stars"></a>
-<br><sub><b>New</b> · Dec 19 · Release 0.1.54: the offline library gets its…</sub>
+<br><sub><b>New</b> · Dec 21 · Release 0.1.55: found by a stranger (#540)</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/mvalancy/j501-agx-orin"><img src="assets/spot/j501-agx-orin-dark.svg" width="100%" alt="j501-agx-orin: a 3D-printable enclosure for the Seeed J501 carrier and Jetson AGX Orin."></a>
@@ -37,7 +37,7 @@ Owner of [Valpatel Software](https://valpatel.com): autonomous systems, simulati
 <!-- spotlight:end -->
 
 <!-- activity:start -->
-<p align="center"><sub><b>Latest releases</b> · <a href="https://github.com/mvalancy/val-ark/releases/tag/0.1.54">val-ark 0.1.54</a> Dec 19 · <a href="https://github.com/Valpatel/cad-agent/releases/tag/v0.56.0">cad-agent v0.56.0</a> Dec 11</sub></p>
+<p align="center"><sub><b>Latest releases</b> · <a href="https://github.com/mvalancy/val-ark/releases/tag/0.1.55">val-ark 0.1.55</a> Dec 21 · <a href="https://github.com/Valpatel/cad-agent/releases/tag/v0.57.0">cad-agent v0.57.0</a> Dec 21</sub></p>
 <!-- activity:end -->
 
 ### Valpatel
